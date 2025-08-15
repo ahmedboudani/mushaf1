@@ -1,0 +1,77 @@
+
+body {
+    direction:rtl;text-align:right;
+    margin: 5px;
+    padding: 0;
+    background-color:black;
+    box-shadow: 0 4px 4px #EF9815;
+    color:#EF9815;
+    font-weight: bold
+    
+}
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&family=Playwrite+HU:wght@100..400&family=Reem+Kufi:wght@400..700&display=swap');
+#h2{
+font-family: "IBM Plex Sans Arabic", sans-serif;
+  }
+#paragraph{
+font-family: "IBM Plex Sans Arabic", sans-serif;
+ color:#EF9815
+}
+#y{
+width:100%
+
+}
+#t{
+font-weight: bold
+}
+
+.img{
+border-radius: 4px;
+display: flex;
+flex-direction: row;
+align-items: center;
+gap: 10px;
+margin: 10px;
+
+}
+.img #img{
+width: 900px;
+height: 300px;
+border-radius: 4px;
+margin-right: 200px;
+}
+.logo{
+display: flex;
+margin: 5px;
+padding: 5px;
+background-color: white;
+color: black;
+border-radius: 10px;
+}
+.img_logo{
+  width: 40px;
+  height: 40px;
+}
+.logo h1{
+margin: 10px;
+font-family: "IBM Plex Sans Arabic", sans-serif;
+}
+
+.sourat{
+  align-items: center;
+  display: flex;
+  margin: 5px;
+ padding-bottom: 10px;
+  
+}
+.sora{
+display: flex;
+ margin-right:30px;
+align-items: center;
+background-color: #EF9815;
+border-radius: 10px;
+color: black;
+padding: 5px;
+width: 260px;
+}
+
